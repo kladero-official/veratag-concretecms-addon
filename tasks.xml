@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<concrete5-cif version="1.0">
+  <tasks><task handle="veratag_synchronize" package="veratag"/></tasks>
+  <tasksets><taskset handle="maintenance"><task handle="veratag_synchronize"/></taskset></tasksets>
+</concrete5-cif>

@@ -1,0 +1,44 @@
+{
+  "name": "kladero/veratag-concretecms-addon",
+  "description": "vera[tag] for Concrete CMS: synchronizes verifiable disclosure data, manages channel settings and publishes language-aware disclosures on qualifying pages.",
+  "type": "concrete5-package",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "concrete",
+    "concrete-cms",
+    "package",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content-labeling"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-concretecms-addon/issues",
+    "source": "https://github.com/kladero/veratag-concretecms-addon"
+  },
+  "require": {
+    "php": ">=8.4.0 <8.5.0",
+    "ext-json": "*",
+    "ext-pdo": "*",
+    "ext-sodium": "*",
+    "concrete5/core": "9.5.7",
+    "ext-mbstring": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "VeraTag\\Concrete\\": "src/php/"
+    }
+  },
+  "extra": {
+    "installer-name": "veratag"
+  }
+}

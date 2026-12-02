@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema version="0.3">
+  <table name="VeratagSettings">
+    <field name="settingKey" type="C" size="100"><KEY/><NOTNULL/></field>
+    <field name="settingValue" type="X2"><NOTNULL/></field>
+  </table>
+  <table name="VeratagDisclosures">
+    <field name="recordKey" type="C" size="255"><KEY/><NOTNULL/></field>
+    <field name="pageUrl" type="C" size="2048"><NOTNULL/></field>
+    <field name="addedOrder" type="I"><NOTNULL/><DEFAULT value="0"/></field>
+    <field name="contentJson" type="X2"><NOTNULL/></field>
+  </table>
+  <table name="VeratagDictionaries">
+    <field name="dictionaryKey" type="C" size="255"><KEY/><NOTNULL/></field>
+    <field name="dataJson" type="X2"><NOTNULL/></field>
+  </table>
+  <table name="VeratagPushReceipts">
+    <field name="receiptId" type="I"><KEY/><AUTOINCREMENT/></field>
+    <field name="receivedAt" type="T"><NOTNULL/></field>
+    <field name="instruction" type="C" size="100"><NOTNULL/></field>
+    <field name="referenceKey" type="C" size="255"/>
+    <field name="success" type="I1"><NOTNULL/><DEFAULT value="0"/></field>
+    <field name="errorText" type="X"/>
+  </table>
+  <table name="VeratagRenderFiles">
+    <field name="fileName" type="C" size="255"><KEY/><NOTNULL/></field>
+    <field name="version" type="C" size="64"><NOTNULL/></field>
+    <field name="lastOk" type="I1"><NOTNULL/><DEFAULT value="0"/></field>
+    <field name="lastError" type="X"/>
+    <field name="lastFetch" type="T"/>
+  </table>
+</schema>
