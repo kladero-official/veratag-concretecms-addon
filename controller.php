@@ -21,7 +21,7 @@ final class Controller extends Package
     protected $pkgVersion = '1.0.0';
     protected $appVersionRequired = '9.5.7';
     protected $pkgAutoloaderRegistries = ['src/php' => 'VeraTag\\Concrete'];
-    protected $pkgDescription = 'Verified disclosure data, synchronization and visitor rendering for Concrete CMS.';
+    protected $pkgDescription = 'Language-aware AI content disclosures, synchronized with the vera[tag] platform.';
     protected $pkgName = 'vera[tag]';
 
     public function install()
